@@ -3,7 +3,6 @@
 <map>
     <title>index Master</title>
     <topicref href="modules.dita"/>
-    <topicref href="submodule/subFolder/conceptinsubfolder.dita"/>
     <topicref href="Concept.dita"/>
     <topicref href="submodule/indexSM.ditamap" format="ditamap"/>
   <topicref href="docart.xml" format="docbook">
