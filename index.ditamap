@@ -8,4 +8,5 @@
   <topicref href="docart.xml" format="docbook">
     <glossref keys=""/>
   </topicref>
+  <mapref href="relativeSM1/submodule/indexSM.ditamap"/>
 </map>
