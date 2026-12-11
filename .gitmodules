@@ -1,3 +1,6 @@
 [submodule "submodule"]
 	path = submodule
 	url = https://github.com/serbangli/testCF_sm.git
+[submodule "relativeSM/submodule"]
+	path = relativeSM/submodule
+	url = ../testCF_sm
