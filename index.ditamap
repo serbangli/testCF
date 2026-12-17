@@ -5,8 +5,9 @@
     <topicref href="modules.dita"/>
     <topicref href="Concept.dita"/>
     <topicref href="submodule/indexSM.ditamap" format="ditamap"/>
+    <topicref href="submodule/ConceptSM.dita"/>
   <topicref href="docart.xml" format="docbook">
     <glossref keys=""/>
   </topicref>
-  <mapref href="relativeSM1/submodule/indexSM.ditamap"/>
+<mapref href="relativeSM1/submodule/indexSM.ditamap"/>
 </map>
