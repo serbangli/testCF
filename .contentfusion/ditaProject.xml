@@ -24,7 +24,7 @@
             <param name="editlink.enable.edit.in.content.fusion.workspace" value="false"/>
         </publication>
     </deliverable>
-    <deliverable id="d-sfsdfds" name="sfsdfds">
+    <deliverable id="d-sfsdfds" name="eeeee">
         <context idref="vbjjUbdTbSMxKqe"/>
         <output href="webhelp-output"/>
         <publication idref="webhelp">
